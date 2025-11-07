@@ -1,0 +1,53 @@
+
+
+        body.dark-theme {
+            background-color: #1a1a1a;
+            color: #d4e157;
+        }
+
+        body.dark-theme .navbar,
+        body.dark-theme footer {
+            background-color: #1a1a1a !important;
+        }
+
+        body.dark-theme .btn,
+        body.dark-theme .btn-explore,
+        body.dark-theme .btn-read {
+            background-color: #d4e157;
+            color: #004d40;
+            border-color: #d4e157;
+        }
+
+        body.dark-theme .btn-read {
+            border: 2px solid #d4e157;
+            color: #d4e157;
+            background-color: transparent;
+        }
+
+        body.dark-theme .highlight {
+            color: #d4e157;
+        }
+
+        body.dark-theme #theme-toggle {
+            background-color: #d4e157 !important;
+            color: #004d40 !important;
+            
+        }
+
+        body {
+            background-color: #004d40;
+            color: white;
+            font-family: 'Segoe UI', sans-serif;
+            transition: all 0.3s ease-in-out;
+        }
+#theme-toggle{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    text-align: center;
+    border: none;
+    cursor: pointer;
+}
+#theme-icon{
+    font-size: 20px;
+}
